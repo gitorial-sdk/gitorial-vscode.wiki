@@ -13,8 +13,9 @@ Add VS Code commands & UI for stepping through a Git-driven tutorial authoring w
 Live preview of new steps & commits
 
 ## Phase 3: Ecosystem
-1. Onboard 2 Web3 and 1 Web2 Open-Source Projects
-2. Gitorial Introduction Tutorial Video
+1. Create 2 sample Gitorials
+2. Onboard 2 Web3 and 1 Web2 Open-Source Projects
+3. Gitorial Introduction Tutorial Video
 
 ## Phase 4: Specification V0
 - Draft “version 0” of the .gitorial format (folder layout, commit conventions, metadata schema)
