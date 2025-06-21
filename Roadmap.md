@@ -19,3 +19,4 @@ Live preview of new steps & commits
 
 ## Phase 4: Specification V0
 - Draft “version 0” of the .gitorial format (folder layout, commit conventions, metadata schema)
+- Release Gitorial as NPM Package
