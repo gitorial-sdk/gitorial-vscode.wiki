@@ -33,4 +33,6 @@ Should be at step x+1
 1. Open Tutorial
 2. Close Webview
 3. Click to open Tutorial again locally
-4. Should restore Webview
+
+**Expectation**
+Should restore Webview
